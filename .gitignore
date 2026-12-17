@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+demo-run/
+*.img
+manifest.json
+report.json
